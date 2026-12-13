@@ -1,2 +1,1 @@
-# Nexoria-Official
 ©by Zenn
